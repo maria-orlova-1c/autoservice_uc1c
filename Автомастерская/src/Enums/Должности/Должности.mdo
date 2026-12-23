@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e2bf12f4-e9c0-46a1-a806-c351c91cdaff">
+  <producedTypes>
+    <refType typeId="712279ed-1a4c-4590-9be6-695b0aa16681" valueTypeId="64bc2fc9-6452-4add-86cf-1a35fad53750"/>
+    <listType typeId="95aee647-c5a1-4d12-b3f4-e1f5f7bd39fc" valueTypeId="8888808e-97ef-48f2-aae5-e69bb45bf3e7"/>
+    <managerType typeId="3941b1a8-c00f-481d-8d2b-c19b1f86c86f" valueTypeId="9a499f1f-d530-427c-b48b-b725e3aa8cde"/>
+  </producedTypes>
+  <name>Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="ba73a821-962a-46ed-a5db-053f87c72691">
+    <name>АдминистраторБазы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администратор базы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="85f866a9-1a92-44da-a1a7-9ce31754ceda">
+    <name>АдминистраторАвтомастерской</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администратор автомастерской</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="73927d68-4edb-4b22-be8e-6897ff72d3e7">
+    <name>Мастер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мастер</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2e3350c6-8b5e-4b5b-95e8-30f7023a4643">
+    <name>Руководитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

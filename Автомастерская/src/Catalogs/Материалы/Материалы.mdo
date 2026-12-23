@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c6ac33c8-7d59-4ef7-9044-dea6432c002a">
+  <producedTypes>
+    <objectType typeId="e90df3c1-4cf5-4f1d-a185-86b5aed7ebd8" valueTypeId="ca9f9c42-912c-4940-98bb-88dc53066ff6"/>
+    <refType typeId="56292236-1c0e-4490-a13d-b58cdf196518" valueTypeId="ea7288dc-165e-4aca-947c-f17394b10dec"/>
+    <selectionType typeId="226ab701-84b2-4fbf-93b5-876f9d9457c3" valueTypeId="9c284488-6a28-4a7f-a9f1-8b615eb7ad12"/>
+    <listType typeId="efad01c2-b4ca-4d83-ac0e-6651adc2bac3" valueTypeId="94c580fe-1c08-40fe-a773-030a11682ddb"/>
+    <managerType typeId="49051ba3-4ed7-4e3c-ae64-dfee94c4054e" valueTypeId="10955ed0-7cf1-4f37-934f-c912e1cd5f6e"/>
+  </producedTypes>
+  <name>Материалы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Материалы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Материалы.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Материалы.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Материал</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

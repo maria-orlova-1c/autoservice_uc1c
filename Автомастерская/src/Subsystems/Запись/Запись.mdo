@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9fe8da86-11ba-4b34-afe5-cc5604f17c9d">
+  <name>Запись</name>
+  <synonym>
+    <key>ru</key>
+    <value>Запись</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Автомобили</content>
+  <content>Catalog.Клиенты</content>
+  <content>Catalog.Работы</content>
+  <content>Document.Заявка</content>
+</mdclass:Subsystem>

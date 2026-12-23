@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="894bf8d9-efb3-4cc1-b86f-6d2d7281dd9b">
+  <name>АдминистраторСалона</name>
+  <synonym>
+    <key>ru</key>
+    <value>Администратор салона</value>
+  </synonym>
+</mdclass:Role>

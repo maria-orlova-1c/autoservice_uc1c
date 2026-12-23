@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a00866bf-25af-491d-95c0-e99bc3feeacc">
+  <producedTypes>
+    <objectType typeId="95a806e6-c88e-4ec0-8864-892a0a4e1aa8" valueTypeId="efbd7653-9854-45a5-b605-294e48e3d870"/>
+    <refType typeId="2bfca0e4-b7e3-42a7-acfc-67df73b18903" valueTypeId="af933a78-5ca2-41f3-9360-2e96ce38fe3e"/>
+    <selectionType typeId="59dac533-c858-4a84-8dcd-3097acb7d0f3" valueTypeId="98013037-14c2-4ad9-be5d-9f3da2736f61"/>
+    <listType typeId="e6594fba-5834-41f9-bc36-bec56f7d60ac" valueTypeId="9c12ac78-a3d6-4b8c-b97a-649faebca166"/>
+    <managerType typeId="739b6cf6-04b3-45d1-8937-77e522d4f72e" valueTypeId="6dca75cb-a86c-4324-baab-c99c6f9e026e"/>
+  </producedTypes>
+  <name>ВидыРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды расходов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыРасходов.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ВидыРасходов.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Вид расходов</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="36aae84f-7fa0-4e9c-8245-650840cf68f4">
+  <producedTypes>
+    <objectType typeId="433e28f4-a2ef-47a4-b8ff-6b021828b7bb" valueTypeId="94c883ac-4a8a-4680-92f1-690e29fce6f0"/>
+    <refType typeId="0fea644a-fbd6-41fe-83fb-2f62d4e0689d" valueTypeId="fb2a3be6-cdc5-4154-8804-eedebeb5fd4f"/>
+    <selectionType typeId="cfde3708-1d7e-4b00-bffc-8fd7ddb28cdb" valueTypeId="15e7cccc-7e42-47f3-ae25-4be8478b07a6"/>
+    <listType typeId="89a54210-480e-4235-aa9a-8bd8e3b226e6" valueTypeId="4384db26-0d1a-4160-a2b4-3c62e70b1f29"/>
+    <managerType typeId="15bc3721-f0f0-4002-a0af-2781d4f23d50" valueTypeId="3613b536-6509-4072-8622-ef709a8fdd5a"/>
+  </producedTypes>
+  <name>Работы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Работы.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Работы.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Работа</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
